@@ -3,7 +3,7 @@ import { useEffect } from "react";
 
 const FORMSPREE_ID = "mpqvqdod";
 
-const CSS = `@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap');
+const CSS = `@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Jost:wght@300;400;500&display=swap');
 
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -38,7 +38,7 @@ a{color:inherit;text-decoration:none}
 /* HERO */
 .hero{display:grid;grid-template-columns:1.02fr 1fr;min-height:88vh}
 .hero-text{display:flex;flex-direction:column;justify-content:center;padding:70px clamp(28px,5vw,80px)}
-.hero-text .eyebrow{font-size:12px;letter-spacing:2.6px;font-weight:600;margin-bottom:22px;color:var(--muted)}
+.hero-text .eyebrow{font-size:12px;letter-spacing:2.6px;font-weight:500;margin-bottom:22px;color:var(--muted)}
 .hero h1{font-family:var(--serif);font-weight:300;font-size:clamp(44px,5.6vw,84px);line-height:.98;letter-spacing:-1px;color:var(--ink)}
 .hero h1 em{font-style:italic;font-weight:300}
 .hero h1 .caps{text-transform:uppercase;letter-spacing:1px}
@@ -148,7 +148,7 @@ a{color:inherit;text-decoration:none}
 .mem-head{text-align:center;max-width:720px;margin:0 auto 50px}
 .mem-head .eyebrow{margin-bottom:16px}
 .mem-head h2{font-family:var(--serif);font-weight:300;font-size:clamp(32px,4vw,52px);letter-spacing:-.5px;margin-bottom:16px}
-.mem-head p{font-size:14.5px;color:#53493c}
+.mem-head p{font-size:15px;color:#53493c}
 .plans{display:grid;grid-template-columns:1fr 1fr;gap:26px}
 .plan{border:1px solid var(--line);background:#fff;border-radius:12px;padding:clamp(30px,3.4vw,44px);display:flex;flex-direction:column}
 .plan.dark{background:#16140F;color:var(--paper);border-color:#16140F}
@@ -161,7 +161,7 @@ a{color:inherit;text-decoration:none}
 .plan .pd{font-size:13.5px;line-height:1.7;color:#53493c;margin-bottom:24px;padding-bottom:24px;border-bottom:1px solid var(--line)}
 .plan.dark .pd{color:#cdd6c9;border-color:rgba(255,255,255,.18)}
 .plan ul{list-style:none;margin-bottom:30px;flex:1}
-.plan li{font-size:13px;line-height:1.6;color:#4a4236;padding-left:20px;position:relative;margin-bottom:12px}
+.plan li{font-size:13.5px;line-height:1.6;color:#4a4236;padding-left:20px;position:relative;margin-bottom:12px}
 .plan.dark li{color:#d7ded3}
 .plan li:before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--terra)}
 .plan .btn{width:100%}
@@ -264,7 +264,7 @@ a{color:inherit;text-decoration:none}
 .how-steps li{position:relative;padding:0 14px;text-align:center}
 .how-steps li::before{content:"";display:block;width:19px;height:19px;margin:0 auto 26px;border-radius:50%;background:var(--paper);border:1px solid var(--terra);box-shadow:inset 0 0 0 5px var(--paper);background-color:var(--terra)}
 .how-steps .hn{display:block;font-family:var(--serif);font-size:15px;letter-spacing:2px;color:var(--terra);margin-bottom:10px}
-.how-steps h4{font-family:var(--serif);font-weight:400;font-size:clamp(19px,1.7vw,22px);line-height:1.2;color:var(--ink);margin-bottom:8px}
+.how-steps h4{font-family:var(--serif);font-weight:300;font-size:clamp(19px,1.7vw,22px);line-height:1.2;color:var(--ink);margin-bottom:8px}
 .how-steps p{font-size:13.5px;line-height:1.65;color:#53493c;max-width:22ch;margin:0 auto}
 @media(max-width:900px){
  .how{text-align:left}
