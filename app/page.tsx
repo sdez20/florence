@@ -374,7 +374,7 @@ const BODY = `<nav class="nav">
     <div class="pd">Personalized nutritional guidance rooted in cultural intelligence, through thoughtful daily conversation.</div>
     <ul>
      <li>Conversations about the food you cook, your routines, traditions and goals.</li>
-     <li>Guidance shaped by all five disciplines.</li>
+     <li>Guidance for your gut, hormones, skin and energy.</li>
      <li>One practical nourishment step at a time.</li>
     </ul>
     <a href="#join" class="btn">Join the Waitlist</a>
