@@ -288,7 +288,6 @@ const BODY = `<nav class="nav">
 
 <header class="hero">
  <div class="hero-text">
-  <div class="eyebrow">Your food, traditions and health in one conversation</div>
   <h1>Culturally <em>intelligent</em><br><span class="caps">nutrition</span><br>for <em>women</em></h1>
   <a href="#join" class="btn">Join the Waitlist</a>
  </div>
@@ -342,7 +341,6 @@ const BODY = `<nav class="nav">
 <section class="statement" id="principle">
  <div class="statement-box">
   <div class="statement-inner">
-   <div class="eyebrow">Our Core Principle</div>
    <h2>Your culture <em>restored.</em></h2>
    <p>For generations, women have turned to their kitchens and their elders for nourishment. Florence brings that knowledge together with nutrition science, so the food you grew up eating can support your body today.</p>
   </div>
@@ -352,7 +350,6 @@ const BODY = `<nav class="nav">
 <section class="how" id="how">
  <span id="about" aria-hidden="true"></span><span id="disciplines" aria-hidden="true"></span>
  <div class="how-inner">
-  <div class="eyebrow">How Florence Works</div>
   <h2>Nutrition built around <em>your life.</em></h2>
   <ol class="how-steps">
    <li><span class="hn">01</span><h4>Share your story</h4><p>Your goals, culture and the meals you cook.</p></li>
@@ -369,11 +366,9 @@ const BODY = `<nav class="nav">
   <div class="mem-head">
    <div class="eyebrow">Simple &amp; Accessible Pricing</div>
    <h2>Find Your Florence</h2>
-   <p>Choose the membership that fits the level of support you are looking for.</p>
   </div>
   <div class="plans">
    <div class="plan">
-    <div class="pe">Conversational Care</div>
     <h3>Chat with Florence</h3>
     <div class="price">$18 <span>/ month</span></div>
     <div class="pd">Personalized nutritional guidance rooted in cultural intelligence, through thoughtful daily conversation.</div>
@@ -385,7 +380,6 @@ const BODY = `<nav class="nav">
     <a href="#join" class="btn">Join the Waitlist</a>
    </div>
    <div class="plan dark">
-    <div class="pe">The Full Experience</div>
     <h3>All Access</h3>
     <div class="price">$28 <span>/ month</span></div>
     <div class="pd">Everything in Chat with Florence, plus a meal plan review by a culturally intelligent registered dietitian.</div>
